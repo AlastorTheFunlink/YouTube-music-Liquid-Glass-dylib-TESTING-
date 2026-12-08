@@ -1,0 +1,9 @@
+Package: com.prismatic.ytmusic
+Name: Prismatic
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Liquid Glass theme for YouTube Music
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: mobilesubstrate
